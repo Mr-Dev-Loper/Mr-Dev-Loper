@@ -159,10 +159,23 @@ I've also worked on real-world projects involving business websites, web develop
 
 ---
 
-## 🐍 Contribution Graph
+<h2>🐍 Contribution Graph</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mr-Dev-Loper/Mr-Dev-Loper/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Mr-Dev-Loper/Mr-Dev-Loper/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Mr-Dev-Loper/Mr-Dev-Loper/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/Mr-Dev-Loper/Mr-Dev-Loper/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
 </p>
 
 ---
